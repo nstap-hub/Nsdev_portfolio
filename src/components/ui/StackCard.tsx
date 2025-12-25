@@ -1,4 +1,4 @@
-import type { IStackCardProps } from "@/interfaces/IStackCard";
+import type { IStackCardProps } from "../../interfaces/IStackCard";
 import Image from "next/image";
 const StackCard = ({
 title,
